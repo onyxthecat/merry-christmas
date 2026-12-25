@@ -1,5 +1,7 @@
 # 🎄 圣诞节快乐 Merry Christmas
 
+**▶️ 直接玩：https://onyxthecat.github.io/merry-christmas/**
+
 一个双击打开就能玩的圣诞小游戏：抛礼物、接礼物、开盲盒，再把开到的宝贝摆进自己的 3D 圣诞小屋里装修。不用安装、不用联网，一个 HTML 文件就是全部。
 
 ## 怎么玩
